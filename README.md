@@ -17,13 +17,17 @@ Welcome to my personal learning, revision, and code repository! Here, I document
 - [**`01-DSA/`**](./01-DSA/) – Data Structures & Algorithms implementations.
 - [**`02-CS-Fundamentals/`**](./02-CS-Fundamentals/) – OOP, DBMS, OS, and Computer Networks.
 - [**`03-Development/`**](./03-Development/) – Frontend, Backend, APIs, and Databases.
-  - ⚡ [**`01-Redis-Core-Concepts.md`**](./03-Development/Databases/Redis/01-Redis-Core-Concepts.md)
-  - 🛠️ [**`02-Redis-Practical-Projects.md`**](./03-Development/Databases/Redis/02-Redis-Practical-Projects.md)
-  - 🐘 [**`01-Postgres-Basics-and-CRUD.md`**](./03-Development/Databases/PostgreSQL/01-Postgres-Basics-and-CRUD.md) *(Day 1 - Fundamentals, Types, DDL & CRUD)*
-  - 🔍 [**`02-Postgres-Data-Refining-Operators-Aggregates-and-String-Functions.md`**](./03-Development/Databases/PostgreSQL/02-Postgres-Data-Refining-Operators-Aggregates-and-String-Functions.md) *(Day 2 - WHERE, ORDER BY, Operators, Aggregates, GROUP BY & String Functions)*
-  - 🔗 [**`03-Postgres-Alter-Constraints-Relationships-Joins-and-Project.md`**](./03-Development/Databases/PostgreSQL/03-Postgres-Alter-Constraints-Relationships-Joins-and-Project.md) *(Day 3 - ALTER Table, CHECK Constraints, 1:1, 1:N, M:N Relationships, JOINs & E-Store Project)*
-  - ⚡ [**`04-Postgres-Views-Procedures-Functions-WindowFunctions-CTEs-and-Triggers.md`**](./03-Development/Databases/PostgreSQL/04-Postgres-Views-Procedures-Functions-WindowFunctions-CTEs-and-Triggers.md) *(Day 4 - Views, Stored Procedures, Functions, Window Functions, CTEs & Triggers)*
-  - 🧠 [**`05-Postgres-pgvector-Embeddings-and-AI-Vector-Search.md`**](./03-Development/Databases/PostgreSQL/05-Postgres-pgvector-Embeddings-and-AI-Vector-Search.md) *(Day 5 - pgvector, AI Embeddings, HNSW/IVFFlat Indexing, Hybrid Search & RAG)*
+  - **Backend Engineering**:
+    - 🌐 [**`01-API-Design-and-Architecture.md`**](./03-Development/Backend/01-API-Design-and-Architecture.md) *(Day 1 - API Design, REST Constraints, JSON Modeling, HTTP Methods & Idempotency)*
+    - 📋 [**`02-HTTP-Status-Codes-and-OpenAPI-Documentation.md`**](./03-Development/Backend/02-HTTP-Status-Codes-and-OpenAPI-Documentation.md) *(Day 2 - HTTP Status Codes, Response Envelopes, RFC 7807 & OpenAPI/Swagger Specs)*
+  - **Databases**:
+    - ⚡ [**`01-Redis-Core-Concepts.md`**](./03-Development/Databases/Redis/01-Redis-Core-Concepts.md)
+    - 🛠️ [**`02-Redis-Practical-Projects.md`**](./03-Development/Databases/Redis/02-Redis-Practical-Projects.md)
+    - 🐘 [**`01-Postgres-Basics-and-CRUD.md`**](./03-Development/Databases/PostgreSQL/01-Postgres-Basics-and-CRUD.md) *(Day 1 - Fundamentals, Types, DDL & CRUD)*
+    - 🔍 [**`02-Postgres-Data-Refining-Operators-Aggregates-and-String-Functions.md`**](./03-Development/Databases/PostgreSQL/02-Postgres-Data-Refining-Operators-Aggregates-and-String-Functions.md) *(Day 2 - WHERE, ORDER BY, Operators, Aggregates, GROUP BY & String Functions)*
+    - 🔗 [**`03-Postgres-Alter-Constraints-Relationships-Joins-and-Project.md`**](./03-Development/Databases/PostgreSQL/03-Postgres-Alter-Constraints-Relationships-Joins-and-Project.md) *(Day 3 - ALTER Table, CHECK Constraints, 1:1, 1:N, M:N Relationships, JOINs & E-Store Project)*
+    - ⚡ [**`04-Postgres-Views-Procedures-Functions-WindowFunctions-CTEs-and-Triggers.md`**](./03-Development/Databases/PostgreSQL/04-Postgres-Views-Procedures-Functions-WindowFunctions-CTEs-and-Triggers.md) *(Day 4 - Views, Stored Procedures, Functions, Window Functions, CTEs & Triggers)*
+    - 🧠 [**`05-Postgres-pgvector-Embeddings-and-AI-Vector-Search.md`**](./03-Development/Databases/PostgreSQL/05-Postgres-pgvector-Embeddings-and-AI-Vector-Search.md) *(Day 5 - pgvector, AI Embeddings, HNSW/IVFFlat Indexing, Hybrid Search & RAG)*
 - [**`04-System-Design/`**](./04-System-Design/) – System Architecture & High-Level Design (Piyush Garg Series - 11/11 Complete! 🎉).
   - 🏗️ [**`00-System-Design-Roadmap.md`**](./04-System-Design/00-System-Design-Roadmap.md)
   - 🚀 [**`01-What-is-System-Design.md`**](./04-System-Design/01-What-is-System-Design.md) *(Day 1 - Scalable System Architecture Guide)*
@@ -52,4 +56,4 @@ Welcome to my personal learning, revision, and code repository! Here, I document
 
 ## ⏱️ Last Updated
 
-*October 2026*
+*November 2026*
