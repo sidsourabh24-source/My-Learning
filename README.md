@@ -20,6 +20,7 @@ Welcome to my personal learning, revision, and code repository! Here, I document
   - **Backend Engineering**:
     - 🌐 [**`01-API-Design-and-Architecture.md`**](./03-Development/Backend/01-API-Design-and-Architecture.md) *(Day 1 - API Design, REST Constraints, JSON Modeling, HTTP Methods & Idempotency)*
     - 📋 [**`02-HTTP-Status-Codes-and-OpenAPI-Documentation.md`**](./03-Development/Backend/02-HTTP-Status-Codes-and-OpenAPI-Documentation.md) *(Day 2 - HTTP Status Codes, Response Envelopes, RFC 7807 & OpenAPI/Swagger Specs)*
+    - ⚡ [**`03-Understanding-HTTP-From-First-Principles.md`**](./03-Development/Backend/03-Understanding-HTTP-From-First-Principles.md) *(Day 3 - Understanding HTTP: TCP Handshake, HTTP/1.1 vs HTTP/2 vs HTTP/3 QUIC, Wire Anatomy & CORS)*
   - **Databases**:
     - ⚡ [**`01-Redis-Core-Concepts.md`**](./03-Development/Databases/Redis/01-Redis-Core-Concepts.md)
     - 🛠️ [**`02-Redis-Practical-Projects.md`**](./03-Development/Databases/Redis/02-Redis-Practical-Projects.md)
