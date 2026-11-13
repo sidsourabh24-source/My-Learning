@@ -22,6 +22,7 @@ Welcome to my personal learning, revision, and code repository! Here, I document
     - 📋 [**`02-HTTP-Status-Codes-and-OpenAPI-Documentation.md`**](./03-Development/Backend/02-HTTP-Status-Codes-and-OpenAPI-Documentation.md) *(Day 2 - HTTP Status Codes, Response Envelopes, RFC 7807 & OpenAPI/Swagger Specs)*
     - ⚡ [**`03-Understanding-HTTP-and-Serialization-From-First-Principles.md`**](./03-Development/Backend/03-Understanding-HTTP-and-Serialization-From-First-Principles.md) *(Day 3 - HTTP Networking & Serialization: TCP, HTTP/1.1 vs 2 vs 3, Wire Anatomy, CORS & JSON vs Protobuf)*
     - 🔐 [**`04-Authentication-and-Authorization-From-First-Principles.md`**](./03-Development/Backend/04-Authentication-and-Authorization-From-First-Principles.md) *(Day 4 - AuthN vs AuthZ: Stateful Sessions, Cookies, Cryptography, JWTs, Dual-Token Rotation & RBAC)*
+    - 🏗️ [**`05-Validations-Transformations-and-Layered-Architecture.md`**](./03-Development/Backend/05-Validations-Transformations-and-Layered-Architecture.md) *(Day 5 - Validations & Layered Architecture: Zod Schemas, Mass Assignment, Middlewares, Request Context, Controllers, Services & Repositories)*
   - **Databases**:
     - ⚡ [**`01-Redis-Core-Concepts.md`**](./03-Development/Databases/Redis/01-Redis-Core-Concepts.md)
     - 🛠️ [**`02-Redis-Practical-Projects.md`**](./03-Development/Databases/Redis/02-Redis-Practical-Projects.md)
