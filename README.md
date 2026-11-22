@@ -26,6 +26,7 @@ Welcome to my personal learning, revision, and code repository! Here, I document
     - 🌐 [**`06-Complete-REST-API-Design-From-First-Principles.md`**](./03-Development/Backend/06-Complete-REST-API-Design-From-First-Principles.md) *(Day 6 - Complete REST API Design: Richardson Model, URI Naming Rules, Idempotency-Key Pattern, Keyset Pagination & RFC 7807)*
     - 🐘 [**`07-Mastering-Databases-with-PostgreSQL-From-First-Principles.md`**](./03-Development/Backend/07-Mastering-Databases-with-PostgreSQL-From-First-Principles.md) *(Day 7 - Mastering PostgreSQL Internals: Type Traps, UUIDv7, Safe Migrations, ACID, Isolation Levels, EXPLAIN, MVCC & PgBouncer)*
     - ⚡ [**`08-Caching-Architectures-and-Internals-From-First-Principles.md`**](./03-Development/Backend/08-Caching-Architectures-and-Internals-From-First-Principles.md) *(Day 8 - Caching Architectures: Latency Math, Cache-Aside vs Write-Through, Delete Don't Update, Thundering Herd, Avalanche & HTTP Cache-Control)*
+    - 🛡️ [**`09-Backend-Security-Everything-You-Need-to-Know-From-First-Principles.md`**](./03-Development/Backend/09-Backend-Security-Everything-You-Need-to-Know-From-First-Principles.md) *(Day 9 - Backend Security: Assumptions as Vulnerabilities, SQLi, Command Injection, Argon2id, BOLA/IDOR, XSS, CSRF & 10-Point Audit)*
   - **Databases**:
     - ⚡ [**`01-Redis-Core-Concepts.md`**](./03-Development/Databases/Redis/01-Redis-Core-Concepts.md)
     - 🛠️ [**`02-Redis-Practical-Projects.md`**](./03-Development/Databases/Redis/02-Redis-Practical-Projects.md)
