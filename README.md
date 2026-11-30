@@ -31,6 +31,7 @@ Welcome to my personal learning, revision, and code repository! Here, I document
     - 🚀 [**`11-Backend-Scaling-and-Performance-Engineering-Part-2-From-First-Principles.md`**](./03-Development/Backend/11-Backend-Scaling-and-Performance-Engineering-Part-2-From-First-Principles.md) *(Day 11 - Scaling & Performance Part 2: Statelessness, L4 vs L7 Load Balancing, Read Replicas, Sharding, CDNs & Async Queues)*
     - ⚡ [**`12-Concurrency-and-Parallelism-IO-vs-CPU-Bound-From-First-Principles.md`**](./03-Development/Backend/12-Concurrency-and-Parallelism-IO-vs-CPU-Bound-From-First-Principles.md) *(Day 12 - Concurrency & Parallelism: IO vs CPU Bound, OS Threads vs Event Loop, State Machines, Virtual Threads & Mutex vs Channels)*
     - 🧪 [**`13-Testing-for-Backend-Engineers-From-First-Principles.md`**](./03-Development/Backend/13-Testing-for-Backend-Engineers-From-First-Principles.md) *(Day 13 - Backend Testing: Testing Pyramid, 5 Test Doubles, Functional Core, Testcontainers, TDD, Flaky Tests & Stryker Mutation Testing)*
+    - ⚙️ [**`14-DevOps-for-Backend-Engineers-From-First-Principles.md`**](./03-Development/Backend/14-DevOps-for-Backend-Engineers-From-First-Principles.md) *(Day 14 - DevOps for Backend Engineers: Docker Multi-Stage, CI/CD, Blue-Green/Canary, Kubernetes, Terraform IaC, GitOps & SRE Error Budgets)*
   - **Databases**:
     - ⚡ [**`01-Redis-Core-Concepts.md`**](./03-Development/Databases/Redis/01-Redis-Core-Concepts.md)
     - 🛠️ [**`02-Redis-Practical-Projects.md`**](./03-Development/Databases/Redis/02-Redis-Practical-Projects.md)
